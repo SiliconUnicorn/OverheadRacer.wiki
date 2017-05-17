@@ -5,4 +5,4 @@ The Overhead Racer game was conceived of as an idea on May 16, 2017 and begin to
 The game is written in Java and is intended to be merged with two dimensional software that will implement this code.
 
 ## Classes
-`Class Racer`
+[`Class Racer`](https://github.com/SiliconUnicorn/OverheadRacer/wiki/Class-Racer)
