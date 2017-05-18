@@ -6,4 +6,4 @@ The game is written in Java and is intended to be merged with two dimensional so
 
 ## Classes
 * [`Class Racer`](https://github.com/SiliconUnicorn/OverheadRacer/wiki/Class-Racer)
-* [`Class PhysicsBody`](https://github.com/SiliconUnicorn/OverheadRacer/wiki/Class-Racer)
+* [`Class PhysicsBody`](https://github.com/SiliconUnicorn/OverheadRacer/wiki/Class-PhysicsBody)
