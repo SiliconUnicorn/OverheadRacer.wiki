@@ -1,5 +1,5 @@
 # `class BlueScreenOfDeath`
-Represents the background of the world
+This class represents the background of the world.
 
 ## Functions
 * `setupRacers()` :Calls the spawning of the racers
