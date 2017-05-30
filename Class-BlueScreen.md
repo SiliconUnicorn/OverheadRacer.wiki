@@ -1,4 +1,4 @@
-# `class BlueScreenOfDeath`
+# `class BlueScreen`
 This class represents the background of the world.
 
 ## Functions
